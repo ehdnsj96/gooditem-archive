@@ -165,6 +165,39 @@
     "item_num": 3
   },
   {
+    "item_id": "homecafe_grinder",
+    "title": "위즈웰 아로마 커피그라인더, WSG-9900",
+    "price": "26,510원",
+    "tag": "로켓배송",
+    "desc": "다이얼 하나로 분쇄도 세밀 조절!",
+    "img_name": "homecafe_grinder.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8472321870?itemId=24514067572&vendorItemId=91646025652&lptag=AF7086198",
+    "category_key": "homecafe",
+    "item_num": 1
+  },
+  {
+    "item_id": "homecafe_dripper",
+    "title": "빈플러스 에센셜 웨이브 글라스 핸드드립 커피 4종 세트",
+    "price": "20,230원",
+    "tag": "로켓배송",
+    "desc": "드리퍼·서버·여과지 한 번에!",
+    "img_name": "homecafe_dripper.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7829994107?itemId=21293548886&vendorItemId=88353399812&lptag=AF7086198",
+    "category_key": "homecafe",
+    "item_num": 2
+  },
+  {
+    "item_id": "homecafe_frother",
+    "title": "홈플래닛 핸디형 전동 우유거품기",
+    "price": "6,420원",
+    "tag": "로켓배송",
+    "desc": "우유 10초면 카페 라떼 완성!",
+    "img_name": "homecafe_frother.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7216511597?itemId=18276628727&vendorItemId=85422689306&lptag=AF7086198",
+    "category_key": "homecafe",
+    "item_num": 3
+  },
+  {
     "item_id": "kitchen_opener",
     "title": "벨라쿠진 전동 와인 오프너",
     "price": "15,580원",
