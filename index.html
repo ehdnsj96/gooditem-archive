@@ -423,7 +423,7 @@
         <button id="clearBtn" class="clear-btn" aria-label="검색어 지우기">✕</button>
       </div>
       <div class="category-pills">
-        <button class="pill-btn active" data-filter="all">🔥 전체 (33)</button>
+        <button class="pill-btn active" data-filter="all">🔥 전체 (36)</button>
         <button class="pill-btn" data-filter="kitchen">🍳 주방·살림</button>
         <button class="pill-btn" data-filter="living">🏠 자취·리빙</button>
         <button class="pill-btn" data-filter="food">🥗 식비·간편식</button>
@@ -435,6 +435,7 @@
         <button class="pill-btn" data-filter="laundry">🧺 세탁·의류</button>
         <button class="pill-btn" data-filter="sleep">🌙 숙면·침실</button>
         <button class="pill-btn" data-filter="homecafe">☕ 홈카페·커피</button>
+        <button class="pill-btn" data-filter="workout">🏋️ 홈트·운동</button>
       </div>
     </div>
 
@@ -1342,6 +1343,88 @@
         </a>
       </div>
     </div>
+
+    <div class="video-group" data-group="workout">
+      <div class="video-group-header">
+        <span class="video-group-title">🏋️ 홈트·실내운동 꿀템 TOP 3</span>
+        <span class="video-group-tag">영상 3종 추천</span>
+      </div>
+      <div class="product-list">
+        
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/4888844473?itemId=6370601435&vendorItemId=73665788078&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="workout"
+           data-title="코멧 스포츠 nbr 요가매트 20mm, 네이비"
+           data-desc="무릎·팔꿈치 하나도 안 아프게!">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/workout_mat.png" alt="코멧 스포츠 NBR 요가매트 20mm, 네이비" loading="lazy">
+            <div class="item-num-badge">01번</div>
+            <div class="cat-pill-badge">🏋️ 홈트·운동</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">무릎·팔꿈치 하나도 안 아프게!</div>
+            <div class="product-name">코멧 스포츠 NBR 요가매트 20mm, 네이비</div>
+            <div class="product-meta">
+              <span class="price-val">15,090원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/45079633?itemId=17426798113&vendorItemId=3380243063&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="workout"
+           data-title="트라택 epp 폼롤러 + 운동법 매뉴얼, 블랙"
+           data-desc="운동 후 뭉친 근육 5분 정리">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/workout_roller.png" alt="트라택 EPP 폼롤러 + 운동법 매뉴얼, 블랙" loading="lazy">
+            <div class="item-num-badge">02번</div>
+            <div class="cat-pill-badge">🏋️ 홈트·운동</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">운동 후 뭉친 근육 5분 정리</div>
+            <div class="product-name">트라택 EPP 폼롤러 + 운동법 매뉴얼, 블랙</div>
+            <div class="product-meta">
+              <span class="price-val">14,210원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/306146810?itemId=965291522&vendorItemId=5369727509&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="workout"
+           data-title="코멧 스포츠 라텍스 루프밴드 5종 세트"
+           data-desc="강도 5단계라 하체 자극 확실!">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/workout_band.png" alt="코멧 스포츠 라텍스 루프밴드 5종 세트" loading="lazy">
+            <div class="item-num-badge">03번</div>
+            <div class="cat-pill-badge">🏋️ 홈트·운동</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">강도 5단계라 하체 자극 확실!</div>
+            <div class="product-name">코멧 스포츠 라텍스 루프밴드 5종 세트</div>
+            <div class="product-meta">
+              <span class="price-val">6,690원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+      </div>
+    </div>
     </div>
 
     <!-- 검색 결과 없음 배너 -->
@@ -1448,7 +1531,7 @@
 
     // URL Hash support (#kitchen, #living, #food, #desk)
     const hash = window.location.hash.replace("#", "");
-    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping"].includes(hash)) {
+    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage"].includes(hash)) {
       const targetBtn = document.querySelector(`.pill-btn[data-filter="${hash}"]`);
       if (targetBtn) {
         targetBtn.click();

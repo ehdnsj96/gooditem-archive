@@ -361,5 +361,38 @@
     "coupang_url": "https://www.coupang.com/vp/products/9247026267?itemId=20571923542&vendorItemId=87647349184&lptag=AF7086198",
     "category_key": "winter",
     "item_num": 3
+  },
+  {
+    "item_id": "workout_mat",
+    "title": "코멧 스포츠 NBR 요가매트 20mm, 네이비",
+    "price": "15,090원",
+    "tag": "로켓배송",
+    "desc": "무릎·팔꿈치 하나도 안 아프게!",
+    "img_name": "workout_mat.png",
+    "coupang_url": "https://www.coupang.com/vp/products/4888844473?itemId=6370601435&vendorItemId=73665788078&lptag=AF7086198",
+    "category_key": "workout",
+    "item_num": 1
+  },
+  {
+    "item_id": "workout_roller",
+    "title": "트라택 EPP 폼롤러 + 운동법 매뉴얼, 블랙",
+    "price": "14,210원",
+    "tag": "로켓배송",
+    "desc": "운동 후 뭉친 근육 5분 정리",
+    "img_name": "workout_roller.png",
+    "coupang_url": "https://www.coupang.com/vp/products/45079633?itemId=17426798113&vendorItemId=3380243063&lptag=AF7086198",
+    "category_key": "workout",
+    "item_num": 2
+  },
+  {
+    "item_id": "workout_band",
+    "title": "코멧 스포츠 라텍스 루프밴드 5종 세트",
+    "price": "6,690원",
+    "tag": "로켓배송",
+    "desc": "강도 5단계라 하체 자극 확실!",
+    "img_name": "workout_band.png",
+    "coupang_url": "https://www.coupang.com/vp/products/306146810?itemId=965291522&vendorItemId=5369727509&lptag=AF7086198",
+    "category_key": "workout",
+    "item_num": 3
   }
 ]
