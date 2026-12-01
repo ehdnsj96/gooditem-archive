@@ -297,6 +297,39 @@
     "item_num": 3
   },
   {
+    "item_id": "pet_waterfountain",
+    "title": "딩동펫 반려동물 파운틴 올스텐 정수기 2L",
+    "price": "27,900원",
+    "tag": "로켓배송",
+    "desc": "흐르는 물이라 안 마시던 냥이도",
+    "img_name": "pet_waterfountain.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7650109423?itemId=20352735961&vendorItemId=87437183413&lptag=AF7086198",
+    "category_key": "pet",
+    "item_num": 1
+  },
+  {
+    "item_id": "pet_scratcher",
+    "title": "코멧 펫 고양이 쇼파 스크래쳐, 타원형, 1개",
+    "price": "5,690원",
+    "tag": "로켓배송",
+    "desc": "소파 긁는 손길 여기로 오세요",
+    "img_name": "pet_scratcher.png",
+    "coupang_url": "https://www.coupang.com/vp/products/335833200?itemId=17982326014&vendorItemId=85139110125&lptag=AF7086198",
+    "category_key": "pet",
+    "item_num": 2
+  },
+  {
+    "item_id": "pet_brush",
+    "title": "코멧 펫 100% 고무헤드 반려동물 슬리커 브러쉬, 1개",
+    "price": "6,820원",
+    "tag": "로켓배송",
+    "desc": "죽은 털만 쏙 빗겨지는 고무핀",
+    "img_name": "pet_brush.png",
+    "coupang_url": "https://www.coupang.com/vp/products/6237113432?itemId=12567158265&vendorItemId=79835363146&lptag=AF7086198",
+    "category_key": "pet",
+    "item_num": 3
+  },
+  {
     "item_id": "sleep_pillow",
     "title": "코멧 홈 메모리폼 경추베개, 그레이, 1개",
     "price": "8,990원",
