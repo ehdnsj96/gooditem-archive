@@ -33,6 +33,39 @@
     "item_num": 3
   },
   {
+    "item_id": "camping_lantern",
+    "title": "코멧 걸어서 사용하는 충전식 LED 감성 캠핑 랜턴, 블랙, 1개",
+    "price": "8,290원",
+    "tag": "로켓배송",
+    "desc": "텐트에 걸면 분위기 완성!",
+    "img_name": "camping_lantern.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8512052933?itemId=24639798903&vendorItemId=91650673932&lptag=AF7086198",
+    "category_key": "camping",
+    "item_num": 1
+  },
+  {
+    "item_id": "camping_stool",
+    "title": "코멧 아웃도어 휴대용 높이조절 캠핑스툴, 아몬드, 1개",
+    "price": "5,990원",
+    "tag": "로켓배송",
+    "desc": "접으면 우산만 해지는 스툴",
+    "img_name": "camping_stool.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8255331367?itemId=26330885882&vendorItemId=93308154253&lptag=AF7086198",
+    "category_key": "camping",
+    "item_num": 2
+  },
+  {
+    "item_id": "camping_table",
+    "title": "코멧 아웃도어 캠핑테이블 캠핑폴딩박스 + 식탁매트, 블랙",
+    "price": "12,340원",
+    "tag": "로켓배송",
+    "desc": "짐은 안에, 상판은 테이블로!",
+    "img_name": "camping_table.png",
+    "coupang_url": "https://www.coupang.com/vp/products/5301822200?itemId=13841605055&vendorItemId=81091705765&lptag=AF7086198",
+    "category_key": "camping",
+    "item_num": 3
+  },
+  {
     "item_id": "car_diffuser",
     "title": "코코도르 우드볼 차량용 디퓨저 50ml 2개입",
     "price": "7,900원",
