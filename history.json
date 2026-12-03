@@ -396,6 +396,39 @@
     "item_num": 3
   },
   {
+    "item_id": "travel_compress",
+    "title": "브랜든 2세대 여행용 부피순삭 압축 파우치, 소프트카키, S",
+    "price": "17,000원",
+    "tag": "로켓배송",
+    "desc": "지퍼만 닫으면 옷 부피 반으로!",
+    "img_name": "travel_compress.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8530274261?itemId=22066591018&vendorItemId=89113734446&lptag=AF7086198",
+    "category_key": "travel",
+    "item_num": 1
+  },
+  {
+    "item_id": "travel_pouch",
+    "title": "코멧 여행용 세면도구 정리 파우치, 베이지, S",
+    "price": "4,140원",
+    "tag": "로켓배송",
+    "desc": "숙소 화장실에 걸어두고 바로 사용!",
+    "img_name": "travel_pouch.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7660872774?itemId=20409590616&vendorItemId=87491654234&lptag=AF7086198",
+    "category_key": "travel",
+    "item_num": 2
+  },
+  {
+    "item_id": "travel_folding",
+    "title": "마켓피오 여행용 캐리어 보조 폴딩 백, 타입4",
+    "price": "4,400원",
+    "tag": "로켓배송",
+    "desc": "접으면 손바닥만 한 보조 가방!",
+    "img_name": "travel_folding.png",
+    "coupang_url": "https://www.coupang.com/vp/products/237183661?itemId=751743193&vendorItemId=4898834162&lptag=AF7086198",
+    "category_key": "travel",
+    "item_num": 3
+  },
+  {
     "item_id": "winter_handwarmer",
     "title": "티엘팩토리 충전식 손난로 보조배터리 5000mAh, 플랫블랙",
     "price": "11,200원",
