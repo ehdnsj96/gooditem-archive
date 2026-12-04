@@ -1780,7 +1780,7 @@
 
     // URL Hash support (#kitchen, #living, #food, #desk)
     const hash = window.location.hash.replace("#", "");
-    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid"].includes(hash)) {
+    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid", "bodycare", "lighting"].includes(hash)) {
       const targetBtn = document.querySelector(`.pill-btn[data-filter="${hash}"]`);
       if (targetBtn) {
         targetBtn.click();
