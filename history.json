@@ -396,6 +396,39 @@
     "item_num": 3
   },
   {
+    "item_id": "storage_hanger",
+    "title": "코멧 코팅 논슬립 옷걸이, 그레이, 30개",
+    "price": "7,890원",
+    "tag": "로켓배송",
+    "desc": "옷이 흘러내리지 않는 코팅 논슬립",
+    "img_name": "storage_hanger.png",
+    "coupang_url": "https://www.coupang.com/vp/products/256738242?itemId=1073330934&vendorItemId=5565470969&lptag=AF7086198",
+    "category_key": "storage",
+    "item_num": 1
+  },
+  {
+    "item_id": "storage_box",
+    "title": "코멧 홈 심플한 리빙박스 팬트리 정리함 L, 화이트, 4개",
+    "price": "13,890원",
+    "tag": "로켓배송",
+    "desc": "뚜껑 덮으면 그대로 수납 끝!",
+    "img_name": "storage_box.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7252359878?itemId=18451001721&vendorItemId=85591775347&lptag=AF7086198",
+    "category_key": "storage",
+    "item_num": 2
+  },
+  {
+    "item_id": "storage_drawer",
+    "title": "Vtopmart 조립식 다용도 서랍 정리 트레이 수납함 15p, 투명, 1세트",
+    "price": "9,680원",
+    "tag": "로켓배송",
+    "desc": "서랍 안을 칸칸이 나눠 정리!",
+    "img_name": "storage_drawer.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9076461605?itemId=26629258192&vendorItemId=92671190644&lptag=AF7086198",
+    "category_key": "storage",
+    "item_num": 3
+  },
+  {
     "item_id": "travel_compress",
     "title": "브랜든 2세대 여행용 부피순삭 압축 파우치, 소프트카키, S",
     "price": "17,000원",
