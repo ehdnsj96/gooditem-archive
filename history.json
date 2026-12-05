@@ -165,6 +165,39 @@
     "item_num": 3
   },
   {
+    "item_id": "entryway_shoerack",
+    "title": "코멧 와이드 신발정리대 블랙, 20개",
+    "price": "13,990원",
+    "tag": "로켓배송",
+    "desc": "신발장 한 칸에 두 켤레씩!",
+    "img_name": "entryway_shoerack.png",
+    "coupang_url": "https://www.coupang.com/vp/products/2208178316?itemId=3757956007&vendorItemId=71743062250&lptag=AF7086198",
+    "category_key": "entryway",
+    "item_num": 1
+  },
+  {
+    "item_id": "entryway_deodorizer",
+    "title": "코멧 리프레쉬 신발 탈취 스프레이, 100ml, 1개",
+    "price": "5,390원",
+    "tag": "로켓배송",
+    "desc": "신발 냄새·세균 한 번에!",
+    "img_name": "entryway_deodorizer.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8243334238?itemId=23722618721&vendorItemId=90747442401&lptag=AF7086198",
+    "category_key": "entryway",
+    "item_num": 2
+  },
+  {
+    "item_id": "entryway_umbrella",
+    "title": "코멧 홈 철제 메쉬 우산꽂이, 블랙, 1개",
+    "price": "7,820원",
+    "tag": "로켓배송",
+    "desc": "비 오는 날 우산 자리 고민 끝!",
+    "img_name": "entryway_umbrella.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7597404333?itemId=20089546292&vendorItemId=87184937434&lptag=AF7086198",
+    "category_key": "entryway",
+    "item_num": 3
+  },
+  {
     "item_id": "food_chicken",
     "title": "굽네 오븐구이 통닭가슴살 3종 7팩 세트",
     "price": "19,400원",
