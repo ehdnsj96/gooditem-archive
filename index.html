@@ -423,7 +423,7 @@
         <button id="clearBtn" class="clear-btn" aria-label="검색어 지우기">✕</button>
       </div>
       <div class="category-pills">
-        <button class="pill-btn active" data-filter="all">🔥 전체 (51)</button>
+        <button class="pill-btn active" data-filter="all">🔥 전체 (54)</button>
         <button class="pill-btn" data-filter="kitchen">🍳 주방·살림</button>
         <button class="pill-btn" data-filter="living">🏠 자취·리빙</button>
         <button class="pill-btn" data-filter="food">🥗 식비·간편식</button>
@@ -441,6 +441,7 @@
         <button class="pill-btn" data-filter="travel">🧳 여행·출장</button>
         <button class="pill-btn" data-filter="storage">📦 수납·정리</button>
         <button class="pill-btn" data-filter="entryway">🚪 현관·신발장</button>
+        <button class="pill-btn" data-filter="humid">💧 가습·습도</button>
       </div>
     </div>
 
@@ -1840,6 +1841,88 @@
         </a>
       </div>
     </div>
+
+    <div class="video-group" data-group="humid">
+      <div class="video-group-header">
+        <span class="video-group-title">💧 건조한 겨울 실내 가습 꿀템 TOP 3</span>
+        <span class="video-group-tag">영상 3종 추천</span>
+      </div>
+      <div class="product-list">
+        
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/5381260933?itemId=7994009245&vendorItemId=75282911795&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="humid"
+           data-title="홈플래닛 초음파 가습기 2l, h1008a1"
+           data-desc="2l 물통 하나로 밤새 촉촉!">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/humid_humidifier.png" alt="홈플래닛 초음파 가습기 2L, H1008A1" loading="lazy">
+            <div class="item-num-badge">01번</div>
+            <div class="cat-pill-badge">💧 가습·습도</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">2L 물통 하나로 밤새 촉촉!</div>
+            <div class="product-name">홈플래닛 초음파 가습기 2L, H1008A1</div>
+            <div class="product-meta">
+              <span class="price-val">24,990원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/72986941?itemId=243287302&vendorItemId=71474316987&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="humid"
+           data-title="카스 디지털 온습도계 t023, 화이트, 1개"
+           data-desc="습도 40~60%인지 눈으로 확인!">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/humid_hygrometer.png" alt="카스 디지털 온습도계 T023, 화이트, 1개" loading="lazy">
+            <div class="item-num-badge">02번</div>
+            <div class="cat-pill-badge">💧 가습·습도</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">습도 40~60%인지 눈으로 확인!</div>
+            <div class="product-name">카스 디지털 온습도계 T023, 화이트, 1개</div>
+            <div class="product-meta">
+              <span class="price-val">9,890원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/7737154476?itemId=21437153547&vendorItemId=88491841358&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="humid"
+           data-title="크리오 생활물가 구연산 다목적 세정제, 1kg, 1개"
+           data-desc="가습기·전기포트 석회질 제거">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/humid_cleaner.png" alt="크리오 생활물가 구연산 다목적 세정제, 1kg, 1개" loading="lazy">
+            <div class="item-num-badge">03번</div>
+            <div class="cat-pill-badge">💧 가습·습도</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">가습기·전기포트 석회질 제거</div>
+            <div class="product-name">크리오 생활물가 구연산 다목적 세정제, 1kg, 1개</div>
+            <div class="product-meta">
+              <span class="price-val">6,930원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+      </div>
+    </div>
     </div>
 
     <!-- 검색 결과 없음 배너 -->
@@ -1946,7 +2029,7 @@
 
     // URL Hash support (#kitchen, #living, #food, #desk)
     const hash = window.location.hash.replace("#", "");
-    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid", "bodycare", "lighting"].includes(hash)) {
+    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid", "bodycare", "lighting", "fridge", "insulation"].includes(hash)) {
       const targetBtn = document.querySelector(`.pill-btn[data-filter="${hash}"]`);
       if (targetBtn) {
         targetBtn.click();
