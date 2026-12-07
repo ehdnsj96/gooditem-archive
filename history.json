@@ -396,6 +396,39 @@
     "item_num": 3
   },
   {
+    "item_id": "lighting_sensor",
+    "title": "홈플래닛 간편하게 부착하는 모션감지 센서등, 화이트",
+    "price": "6,630원",
+    "tag": "로켓배송",
+    "desc": "붙이기만 하면 움직일 때 자동 점등!",
+    "img_name": "lighting_sensor.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8106661328?itemId=22948715887&vendorItemId=89982984868&lptag=AF7086198",
+    "category_key": "lighting",
+    "item_num": 1
+  },
+  {
+    "item_id": "lighting_stand",
+    "title": "홈플래닛 충전식 LED 스탠드 무드등 + 리모컨 세트, 화이트",
+    "price": "8,470원",
+    "tag": "로켓배송",
+    "desc": "리모컨으로 밝기·타이머 조절!",
+    "img_name": "lighting_stand.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7600154384?itemId=20102972021&vendorItemId=87198049002&lptag=AF7086198",
+    "category_key": "lighting",
+    "item_num": 2
+  },
+  {
+    "item_id": "lighting_floor",
+    "title": "코멧 업라이트 거실스탠드 LED전구포함, 화이트",
+    "price": "17,300원",
+    "tag": "로켓배송",
+    "desc": "거실 한쪽만 켜도 호텔 조명!",
+    "img_name": "lighting_floor.png",
+    "coupang_url": "https://www.coupang.com/vp/products/6590379595?itemId=14869152830&vendorItemId=82108197408&lptag=AF7086198",
+    "category_key": "lighting",
+    "item_num": 3
+  },
+  {
     "item_id": "living_vacuum",
     "title": "홈플래닛 무선 핸디 청소기",
     "price": "27,990원",
