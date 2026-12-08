@@ -264,6 +264,39 @@
     "item_num": 3
   },
   {
+    "item_id": "fridge_tray",
+    "title": "코멧 냉장고 정리 트레이, 투명, 10개",
+    "price": "6,310원",
+    "tag": "로켓배송",
+    "desc": "냉장고 칸마다 딱 맞게 쪼개기",
+    "img_name": "fridge_tray.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8529481261?itemId=24695113005&vendorItemId=91704847032&lptag=AF7086198",
+    "category_key": "fridge",
+    "item_num": 1
+  },
+  {
+    "item_id": "fridge_egg",
+    "title": "달팽이리빙 퀴진드마망 자동 오픈 계란 한판 보관함 3단 30구",
+    "price": "7,120원",
+    "tag": "로켓배송",
+    "desc": "한 판 30구, 당기면 스르륵",
+    "img_name": "fridge_egg.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7136860724?itemId=17909609821&vendorItemId=85072304621&lptag=AF7086198",
+    "category_key": "fridge",
+    "item_num": 2
+  },
+  {
+    "item_id": "fridge_turntable",
+    "title": "코멧 다용도 투명 회전트레이, 클리어, 1개",
+    "price": "6,450원",
+    "tag": "로켓배송",
+    "desc": "돌리기만 하면 뒤에 것도 나와요",
+    "img_name": "fridge_turntable.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8401185194?itemId=24284985500&vendorItemId=91301276094&lptag=AF7086198",
+    "category_key": "fridge",
+    "item_num": 3
+  },
+  {
     "item_id": "homecafe_grinder",
     "title": "위즈웰 아로마 커피그라인더, WSG-9900",
     "price": "26,510원",
