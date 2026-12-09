@@ -363,6 +363,39 @@
     "item_num": 3
   },
   {
+    "item_id": "insulation_tape",
+    "title": "탐사 홈 5중날 투명 문풍지 6M, 2개",
+    "price": "6,810원",
+    "tag": "로켓배송",
+    "desc": "창틀 틈새 찬바람 5중날로 차단",
+    "img_name": "insulation_tape.png",
+    "coupang_url": "https://www.coupang.com/vp/products/4699157334?itemId=5915842842&vendorItemId=73213893762&lptag=AF7086198",
+    "category_key": "insulation",
+    "item_num": 1
+  },
+  {
+    "item_id": "insulation_pad",
+    "title": "코멧 창틈막이 패드 1m, 9개",
+    "price": "5,430원",
+    "tag": "로켓배송",
+    "desc": "샷시 틈새 스펀지로 꽉 채우기",
+    "img_name": "insulation_pad.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7692234732?itemId=20573230724&vendorItemId=87648538654&lptag=AF7086198",
+    "category_key": "insulation",
+    "item_num": 2
+  },
+  {
+    "item_id": "insulation_bubble",
+    "title": "탐사 3중 단열뽁뽁이 에어캡 무지, 10m, 1개",
+    "price": "8,890원",
+    "tag": "로켓배송",
+    "desc": "유리창 전체에 붙이면 끝",
+    "img_name": "insulation_bubble.png",
+    "coupang_url": "https://www.coupang.com/vp/products/320451654?itemId=1025435884&vendorItemId=5468543804&lptag=AF7086198",
+    "category_key": "insulation",
+    "item_num": 3
+  },
+  {
     "item_id": "kitchen_opener",
     "title": "벨라쿠진 전동 와인 오프너",
     "price": "15,580원",
