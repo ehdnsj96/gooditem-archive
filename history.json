@@ -594,6 +594,39 @@
     "item_num": 3
   },
   {
+    "item_id": "power_switch",
+    "title": "써지오 개별스위치 멀티탭 6구 DH-1668-MT + 안전커버 2p 랜덤 발송, 1.5m, 1개",
+    "price": "12,510원",
+    "tag": "로켓배송",
+    "desc": "안 쓰는 구멍만 눌러 끄기",
+    "img_name": "power_switch.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7046278942?itemId=15676083650&vendorItemId=82891545407&lptag=AF7086198",
+    "category_key": "power",
+    "item_num": 1
+  },
+  {
+    "item_id": "power_plug",
+    "title": "타포 미니 스마트 Wi-Fi 플러그, 72mm, 1개",
+    "price": "13,400원",
+    "tag": "로켓배송",
+    "desc": "밖에서도 폰으로 전원 차단",
+    "img_name": "power_plug.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7869821792?itemId=7484249364&vendorItemId=74775052656&lptag=AF7086198",
+    "category_key": "power",
+    "item_num": 2
+  },
+  {
+    "item_id": "power_timer",
+    "title": "엠비에프 24시간 절전형 타이머 콘센트 스위치 1구 MBF-TSW24A, 78mm, 1개",
+    "price": "7,890원",
+    "tag": "무료배송",
+    "desc": "전기장판·환풍기 자동 꺼짐",
+    "img_name": "power_timer.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8156658677?itemId=23239544495&vendorItemId=90271983300&lptag=AF7086198",
+    "category_key": "power",
+    "item_num": 3
+  },
+  {
     "item_id": "sleep_pillow",
     "title": "코멧 홈 메모리폼 경추베개, 그레이, 1개",
     "price": "8,990원",
