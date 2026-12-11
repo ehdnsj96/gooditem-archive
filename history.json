@@ -561,6 +561,39 @@
     "item_num": 3
   },
   {
+    "item_id": "noise_gasket",
+    "title": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
+    "price": "5,890원",
+    "tag": "로켓배송",
+    "desc": "문틈 벌어진 곳 3m로 밀봉",
+    "img_name": "noise_gasket.png",
+    "coupang_url": "https://www.coupang.com/vp/products/24234528?itemId=94383959&vendorItemId=3167457290&lptag=AF7086198",
+    "category_key": "noise",
+    "item_num": 1
+  },
+  {
+    "item_id": "noise_panel",
+    "title": "집돑돑이 침실 방문용 문틈 밀폐 방음 차단 바람막이, 2개",
+    "price": "8,500원",
+    "tag": "로켓배송",
+    "desc": "방문 아래 틈쇄 소리·바람 밀폐",
+    "img_name": "noise_panel.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9248658027?itemId=28649423586&vendorItemId=96234359065&lptag=AF7086198",
+    "category_key": "noise",
+    "item_num": 2
+  },
+  {
+    "item_id": "noise_mat",
+    "title": "희우스포츠 방음방진 홈짐 층간소음 런닝머신 매트 50cm*50cm, 15mm 사각매트 5pc",
+    "price": "32,650원",
+    "tag": "로켓배송",
+    "desc": "15mm 두께로 진동 흡수",
+    "img_name": "noise_mat.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7791843896?itemId=23117114106&lptag=AF7086198",
+    "category_key": "noise",
+    "item_num": 3
+  },
+  {
     "item_id": "pet_waterfountain",
     "title": "딩동펫 반려동물 파운틴 올스텐 정수기 2L",
     "price": "27,900원",
