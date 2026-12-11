@@ -198,6 +198,39 @@
     "item_num": 3
   },
   {
+    "item_id": "drain_chrome",
+    "title": "탐사 프리미엄 크롬도금 냄새차단 하수구 트랩",
+    "price": "8,280원",
+    "tag": "로켓배송",
+    "desc": "물 무게로 열리고 닫히는 구조",
+    "img_name": "drain_chrome.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8502116917?itemId=24612399976&lptag=AF7086198",
+    "category_key": "drain",
+    "item_num": 1
+  },
+  {
+    "item_id": "drain_mesh",
+    "title": "리빙트리 배수구 거름망 하수구 화장실, 20개, 블랙",
+    "price": "9,980원",
+    "tag": "로켓배송",
+    "desc": "머리카락·이물질 1차 차단",
+    "img_name": "drain_mesh.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8863650700?itemId=25849300739&lptag=AF7086198",
+    "category_key": "drain",
+    "item_num": 2
+  },
+  {
+    "item_id": "drain_trap",
+    "title": "에스엠지냄새제로 하수구용 트랩 50mm, 101 x 54 mm, 1개",
+    "price": "14,900원",
+    "tag": "로켓배송",
+    "desc": "후기 3만 7천 개 스테디셀러",
+    "img_name": "drain_trap.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7380618078?itemId=20382297822&lptag=AF7086198",
+    "category_key": "drain",
+    "item_num": 3
+  },
+  {
     "item_id": "entryway_shoerack",
     "title": "코멧 와이드 신발정리대 블랙, 20개",
     "price": "13,990원",
