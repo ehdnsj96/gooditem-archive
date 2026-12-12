@@ -1,5 +1,38 @@
 [
   {
+    "item_id": "airfryer_liner",
+    "title": "탐사 에어프라이어 종이호일 중형, 60개",
+    "price": "4,300원",
+    "tag": "로켓배송",
+    "desc": "한 장 깔고 그냥 버리면 끝",
+    "img_name": "airfryer_liner.png",
+    "coupang_url": "https://www.coupang.com/vp/products/1262046268?itemId=2263240484&vendorItemId=70260502966&lptag=AF7086198",
+    "category_key": "airfryer",
+    "item_num": 1
+  },
+  {
+    "item_id": "airfryer_pot",
+    "title": "인콕 실리콘 에어프라이어 용기, 크림베이지, 1개",
+    "price": "13,960원",
+    "tag": "로켓배송",
+    "desc": "채반까지 들어있는 실리콘 냄비",
+    "img_name": "airfryer_pot.png",
+    "coupang_url": "https://www.coupang.com/vp/products/5619841346?itemId=9106451324&vendorItemId=76392727205&lptag=AF7086198",
+    "category_key": "airfryer",
+    "item_num": 2
+  },
+  {
+    "item_id": "airfryer_cover",
+    "title": "히키스 전자레인지 냉장고 돔형 푸드커버, 베이지, 1개",
+    "price": "4,220원",
+    "tag": "로켓배송",
+    "desc": "전자레인지 돌릴 때 그릇째 덮기",
+    "img_name": "airfryer_cover.png",
+    "coupang_url": "https://www.coupang.com/vp/products/5498040057?itemId=8532023654&vendorItemId=75819456702&lptag=AF7086198",
+    "category_key": "airfryer",
+    "item_num": 3
+  },
+  {
     "item_id": "bath_shower_filter",
     "title": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
     "price": "6,290원",
