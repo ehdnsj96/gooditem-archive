@@ -726,6 +726,39 @@
     "item_num": 3
   },
   {
+    "item_id": "safety_doorhook",
+    "title": "모락 현관문 안전고리 이중장금 문손잡이 안전잠금장치 블랙, 1개",
+    "price": "7,270원",
+    "tag": "무료배송",
+    "desc": "문 열리기 전에 한 번 더 걸기",
+    "img_name": "safety_doorhook.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8686502564?itemId=25217489094&vendorItemId=92213904349&lptag=AF7086198",
+    "category_key": "safety",
+    "item_num": 1
+  },
+  {
+    "item_id": "safety_window",
+    "title": "코텍스 창문 잠금걸이 좌측 K-7164, 2개",
+    "price": "5,210원",
+    "tag": "무료배송",
+    "desc": "샷시 창문 위아래로 채우기",
+    "img_name": "safety_window.png",
+    "coupang_url": "https://www.coupang.com/vp/products/5645651715?itemId=28303748238&vendorItemId=95907085736&lptag=AF7086198",
+    "category_key": "safety",
+    "item_num": 2
+  },
+  {
+    "item_id": "safety_lock",
+    "title": "현관문 샷시문 육각키 현관 보조키 도어락 잠금장치, 1개",
+    "price": "14,200원",
+    "tag": "무료배송",
+    "desc": "도어락 꺼져도 열쇠로 잠금",
+    "img_name": "safety_lock.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7573423849?itemId=19977619714&vendorItemId=91717121606&lptag=AF7086198",
+    "category_key": "safety",
+    "item_num": 3
+  },
+  {
     "item_id": "sleep_pillow",
     "title": "코멧 홈 메모리폼 경추베개, 그레이, 1개",
     "price": "8,990원",
