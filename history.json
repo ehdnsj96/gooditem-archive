@@ -330,6 +330,39 @@
     "item_num": 3
   },
   {
+    "item_id": "foodbin_basic",
+    "title": "코멧 음식물 쓰레기통 4.8L, 차콜, 1개",
+    "price": "7,990원",
+    "tag": "로켓배송",
+    "desc": "뚜껑 닫으면 냄새·벌레 차단",
+    "img_name": "foodbin_basic.png",
+    "coupang_url": "https://www.coupang.com/vp/products/1465162121?itemId=23703328011&vendorItemId=90728358348&lptag=AF7086198",
+    "category_key": "foodbin",
+    "item_num": 1
+  },
+  {
+    "item_id": "foodbin_hang",
+    "title": "올릭 키친 걸이형 싱크대 휴지통 + 홀더 세트",
+    "price": "4,430원",
+    "tag": "무료배송",
+    "desc": "싱크대 문에 걸어 바로 버리기",
+    "img_name": "foodbin_hang.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9374158251?itemId=27824615012&vendorItemId=93789689344&lptag=AF7086198",
+    "category_key": "foodbin",
+    "item_num": 2
+  },
+  {
+    "item_id": "foodbin_seal",
+    "title": "락앤락 투 핸들 음식물 쓰레기통, 베이지, 1개",
+    "price": "11,700원",
+    "tag": "로켓배송",
+    "desc": "양쪽 손잡이로 들고 비우기 편하게",
+    "img_name": "foodbin_seal.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7608115523?itemId=20142713131&vendorItemId=87237799510&lptag=AF7086198",
+    "category_key": "foodbin",
+    "item_num": 3
+  },
+  {
     "item_id": "fridge_tray",
     "title": "코멧 냉장고 정리 트레이, 투명, 10개",
     "price": "6,310원",
