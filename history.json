@@ -627,6 +627,39 @@
     "item_num": 3
   },
   {
+    "item_id": "mold_tape",
+    "title": "코멧 결로방지 물흡수 테이프 5cm x 5m",
+    "price": "5,790원",
+    "tag": "로켓배송",
+    "desc": "창틀에 붙이면 물방울 흡수",
+    "img_name": "mold_tape.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8599839412?itemId=24936166071&vendorItemId=91942238877&lptag=AF7086198",
+    "category_key": "mold",
+    "item_num": 1
+  },
+  {
+    "item_id": "mold_pad",
+    "title": "플러스라인 결로수분흡수쿠션 2세대, 1개",
+    "price": "12,900원",
+    "tag": "무료배송",
+    "desc": "창틀 하단에 올려두면 끝",
+    "img_name": "mold_pad.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9209186888?itemId=27201494708&vendorItemId=94168891654&lptag=AF7086198",
+    "category_key": "mold",
+    "item_num": 2
+  },
+  {
+    "item_id": "mold_hanger",
+    "title": "결로방지용 고성능 걸이형 제습제, 1kg, 2개",
+    "price": "17,800원",
+    "tag": "무료배송",
+    "desc": "붙박이장·베란다에 걸어두기",
+    "img_name": "mold_hanger.png",
+    "coupang_url": "https://www.coupang.com/vp/products/4748939753?itemId=24915428638&vendorItemId=91921806246&lptag=AF7086198",
+    "category_key": "mold",
+    "item_num": 3
+  },
+  {
     "item_id": "noise_gasket",
     "title": "바로문풍지 사계절 우레탄 문풍지 9mm x 18mm x 3m, 5개",
     "price": "5,890원",
