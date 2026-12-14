@@ -528,6 +528,39 @@
     "item_num": 3
   },
   {
+    "item_id": "kitchenwash_sponge",
+    "title": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미, 8개입, 1개",
+    "price": "9,200원",
+    "tag": "로켓배송",
+    "desc": "코팅팬도 긁힘 없이 닦여요",
+    "img_name": "kitchenwash_sponge.png",
+    "coupang_url": "https://www.coupang.com/vp/products/2140167813?itemId=3634663228&vendorItemId=71620215807&lptag=AF7086198",
+    "category_key": "kitchenwash",
+    "item_num": 1
+  },
+  {
+    "item_id": "kitchenwash_disposable",
+    "title": "스카트 하루한장 THE 버블 수세미, 그레이, 50개입, 1개",
+    "price": "4,260원",
+    "tag": "로켓배송",
+    "desc": "한 장 뜯어 쓰고 그냥 버리기!",
+    "img_name": "kitchenwash_disposable.png",
+    "coupang_url": "https://www.coupang.com/vp/products/1402935103?itemId=2430415008&vendorItemId=70424371600&lptag=AF7086198",
+    "category_key": "kitchenwash",
+    "item_num": 2
+  },
+  {
+    "item_id": "kitchenwash_cloth",
+    "title": "크리넥스 빨아쓰는 위생행주 블루 1겹, 45매, 2개",
+    "price": "6,270원",
+    "tag": "로켓배송",
+    "desc": "행주는 삶지 말고 빨아 쓰세요",
+    "img_name": "kitchenwash_cloth.png",
+    "coupang_url": "https://www.coupang.com/vp/products/6885129342?itemId=568133&vendorItemId=3000446146&lptag=AF7086198",
+    "category_key": "kitchenwash",
+    "item_num": 3
+  },
+  {
     "item_id": "laundry_lint",
     "title": "필립스 보풀제거기, GC-026, 블루",
     "price": "10,610원",
