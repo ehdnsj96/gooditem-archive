@@ -165,6 +165,39 @@
     "item_num": 3
   },
   {
+    "item_id": "carsnow_cover",
+    "title": "탐사 차량용 성에방지 커버 블랙박스 앞유리용 눈덮개 + 보관용 가방",
+    "price": "7,590원",
+    "tag": "로켓배송",
+    "desc": "밤에 덮어두면 성에 제로!",
+    "img_name": "carsnow_cover.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8304588513?itemId=23958018708&vendorItemId=90979531421&lptag=AF7086198",
+    "category_key": "carsnow",
+    "item_num": 1
+  },
+  {
+    "item_id": "carsnow_spray",
+    "title": "불스원 레인OK 성에제거 스프레이, 1개, 400ml",
+    "price": "7,470원",
+    "tag": "로켓배송",
+    "desc": "이미 얼었으면 뿌리고 30초!",
+    "img_name": "carsnow_spray.png",
+    "coupang_url": "https://www.coupang.com/vp/products/44904714?itemId=29394820015&vendorItemId=96309795078&lptag=AF7086198",
+    "category_key": "carsnow",
+    "item_num": 2
+  },
+  {
+    "item_id": "carsnow_antifog",
+    "title": "더클래스 안티포그 김서림 방지제, 120ml, 1개",
+    "price": "9,900원",
+    "tag": "로켓배송",
+    "desc": "실내 유리에 닦아두면 김서림 끝",
+    "img_name": "carsnow_antifog.png",
+    "coupang_url": "https://www.coupang.com/vp/products/6976280145?itemId=17268931390&vendorItemId=4279138910&lptag=AF7086198",
+    "category_key": "carsnow",
+    "item_num": 3
+  },
+  {
     "item_id": "cleaning_mop",
     "title": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개",
     "price": "10,310원",
