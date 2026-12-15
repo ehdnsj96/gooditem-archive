@@ -1023,6 +1023,39 @@
     "item_num": 3
   },
   {
+    "item_id": "winterskin_handcream",
+    "title": "카밀 핸드 앤 네일 크림 클래식, 1개, 100ml",
+    "price": "3,580원",
+    "tag": "무료배송",
+    "desc": "손등 트는 겨울엔 이거!",
+    "img_name": "winterskin_handcream.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9727610179?itemId=26571314049&vendorItemId=83045014806&lptag=AF7086198",
+    "category_key": "winterskin",
+    "item_num": 1
+  },
+  {
+    "item_id": "winterskin_lotion",
+    "title": "세타필 모이스춰라이징 로션, 591ml, 1개",
+    "price": "9,880원",
+    "tag": "무료배송",
+    "desc": "후기 25만 개 보습 로션",
+    "img_name": "winterskin_lotion.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7164345502?itemId=17686805619&vendorItemId=80519514876&lptag=AF7086198",
+    "category_key": "winterskin",
+    "item_num": 2
+  },
+  {
+    "item_id": "winterskin_lipbalm",
+    "title": "바세린 립테라피 스틱, 오리지널, 4.8g, 1개",
+    "price": "2,340원",
+    "tag": "무료배송",
+    "desc": "입술 갈라지기 전에 바르세요",
+    "img_name": "winterskin_lipbalm.png",
+    "coupang_url": "https://www.coupang.com/vp/products/1946659295?itemId=20559880046&vendorItemId=3633486394&lptag=AF7086198",
+    "category_key": "winterskin",
+    "item_num": 3
+  },
+  {
     "item_id": "workout_mat",
     "title": "코멧 스포츠 NBR 요가매트 20mm, 네이비",
     "price": "15,090원",
