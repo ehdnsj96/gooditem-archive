@@ -396,6 +396,39 @@
     "item_num": 3
   },
   {
+    "item_id": "footwarm_tub",
+    "title": "코멧 접이식 덮개 족욕통, 1개, 그레이",
+    "price": "6,210원",
+    "tag": "무료배송",
+    "desc": "뚜껑 덮어 온도 유지!",
+    "img_name": "footwarm_tub.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8791713699?itemId=25589609292&vendorItemId=92580429842&lptag=AF7086198",
+    "category_key": "footwarm",
+    "item_num": 1
+  },
+  {
+    "item_id": "footwarm_heater",
+    "title": "제스파 국내제조 전기 온열 찜질기, SHP6751, 블랙스트라이프",
+    "price": "35,900원",
+    "tag": "무료배송",
+    "desc": "허리·배·어깨 한 장으로",
+    "img_name": "footwarm_heater.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7041169364?itemId=17413108862&vendorItemId=4203322541&lptag=AF7086198",
+    "category_key": "footwarm",
+    "item_num": 2
+  },
+  {
+    "item_id": "footwarm_blanket",
+    "title": "코멧 홈 포근 플리스 똑딱이 담요",
+    "price": "6,590원",
+    "tag": "무료배송",
+    "desc": "똑딱이로 여며 입는 담요",
+    "img_name": "footwarm_blanket.png",
+    "coupang_url": "https://www.coupang.com/vp/products/6925804149?itemId=16741215748&vendorItemId=83923167997&lptag=AF7086198",
+    "category_key": "footwarm",
+    "item_num": 3
+  },
+  {
     "item_id": "fridge_tray",
     "title": "코멧 냉장고 정리 트레이, 투명, 10개",
     "price": "6,310원",
