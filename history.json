@@ -66,6 +66,39 @@
     "item_num": 3
   },
   {
+    "item_id": "bathstorage_shelf",
+    "title": "루이자몰 무타공 욕실선반 다용도 거치대, 1개, 화이트",
+    "price": "6,400원",
+    "tag": "판매자로켓",
+    "desc": "못 없이 붙이는 선반",
+    "img_name": "bathstorage_shelf.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9203783890?itemId=27177754056&vendorItemId=94145371014&lptag=AF7086198",
+    "category_key": "bathstorage",
+    "item_num": 1
+  },
+  {
+    "item_id": "bathstorage_corner",
+    "title": "코멧 3단 스텐 코너선반 소, 1개",
+    "price": "13,660원",
+    "tag": "로켓배송",
+    "desc": "버려지던 코너 3단 활용",
+    "img_name": "bathstorage_corner.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8315997820?itemId=23999727737&vendorItemId=91020598953&lptag=AF7086198",
+    "category_key": "bathstorage",
+    "item_num": 2
+  },
+  {
+    "item_id": "bathstorage_box",
+    "title": "수납킹 다용도 욕실 수납 정리함, 12개, 반투명",
+    "price": "6,800원",
+    "tag": "판매자로켓",
+    "desc": "12개 6,800원, 서랍 정리",
+    "img_name": "bathstorage_box.png",
+    "coupang_url": "https://www.coupang.com/vp/products/9521824829?itemId=28386057813&vendorItemId=96307367046&lptag=AF7086198",
+    "category_key": "bathstorage",
+    "item_num": 3
+  },
+  {
     "item_id": "bodycare_massager",
     "title": "홈플래닛 미니 무선 전동 마사지건, LC-001, 블랙",
     "price": "11,890원",
