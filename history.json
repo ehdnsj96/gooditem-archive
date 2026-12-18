@@ -297,6 +297,39 @@
     "item_num": 3
   },
   {
+    "item_id": "diytools_driver",
+    "title": "스탠맨 C타입충전 리튬이온 전동 드라이버, 1개",
+    "price": "18,800원",
+    "tag": "로켓배송",
+    "desc": "가구 조립·피스 체결 한 방에",
+    "img_name": "diytools_driver.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8208940939?itemId=23556257253&vendorItemId=90582310752&lptag=AF7086198",
+    "category_key": "diytools",
+    "item_num": 1
+  },
+  {
+    "item_id": "diytools_siliconegun",
+    "title": "하우홈 멀티 실리콘 건, 1개",
+    "price": "7,500원",
+    "tag": "로켓배송",
+    "desc": "노즐 절단·헤라 일체형",
+    "img_name": "diytools_siliconegun.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7487650967?itemId=19573269584&vendorItemId=86681015274&lptag=AF7086198",
+    "category_key": "diytools",
+    "item_num": 2
+  },
+  {
+    "item_id": "diytools_ladder",
+    "title": "코멧 접이식 A형 3단 계단형 사다리 블랙, 1개",
+    "price": "24,880원",
+    "tag": "로켓배송",
+    "desc": "접이식 3단 계단형 사다리",
+    "img_name": "diytools_ladder.png",
+    "coupang_url": "https://www.coupang.com/vp/products/7853332349?itemId=21411945534&vendorItemId=88468273873&lptag=AF7086198",
+    "category_key": "diytools",
+    "item_num": 3
+  },
+  {
     "item_id": "drain_chrome",
     "title": "탐사 프리미엄 크롬도금 냄새차단 하수구 트랩",
     "price": "8,280원",
