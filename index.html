@@ -423,7 +423,7 @@
         <button id="clearBtn" class="clear-btn" aria-label="검색어 지우기">✕</button>
       </div>
       <div class="category-pills">
-        <button class="pill-btn active" data-filter="all">🔥 전체 (111)</button>
+        <button class="pill-btn active" data-filter="all">🔥 전체 (114)</button>
         <button class="pill-btn" data-filter="kitchen">🍳 주방·살림</button>
         <button class="pill-btn" data-filter="living">🏠 자취·리빙</button>
         <button class="pill-btn" data-filter="food">🥗 식비·간편식</button>
@@ -461,6 +461,7 @@
         <button class="pill-btn" data-filter="hotdrink">🥤 보온·텀블러</button>
         <button class="pill-btn" data-filter="lunchbox">🍱 도시락·밀프랩</button>
         <button class="pill-btn" data-filter="bathstorage">🚿 욕실수납·정리</button>
+        <button class="pill-btn" data-filter="oralcare">🪥 구강·양치</button>
       </div>
     </div>
 
@@ -3500,6 +3501,88 @@
         </a>
       </div>
     </div>
+
+    <div class="video-group" data-group="oralcare">
+      <div class="video-group-header">
+        <span class="video-group-title">🪥 양치·구강 관리 끝판왕 TOP 3</span>
+        <span class="video-group-tag">영상 3종 추천</span>
+      </div>
+      <div class="product-list">
+        
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/4702868681?itemId=5925511130&vendorItemId=73223531885&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="oralcare"
+           data-title="비타할로 휴대용 무선 구강세정기, f5025, 화이트 + 블루"
+           data-desc="200ml 물통, 4모드 8단계">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/oralcare_waterflosser.png" alt="비타할로 휴대용 무선 구강세정기, F5025, 화이트 + 블루" loading="lazy">
+            <div class="item-num-badge">01번</div>
+            <div class="cat-pill-badge">🪥 구강·양치</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">200ml 물통, 4모드 8단계</div>
+            <div class="product-name">비타할로 휴대용 무선 구강세정기, F5025, 화이트 + 블루</div>
+            <div class="product-meta">
+              <span class="price-val">24,790원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/8549496709?itemId=17990327512&vendorItemId=85146911087&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="oralcare"
+           data-title="오랄비 바이탈리티 초미세모 전동칫솔, 화이트, 1개, d100"
+           data-desc="2분 타이머·30초 알림">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/oralcare_toothbrush.png" alt="오랄비 바이탈리티 초미세모 전동칫솔, 화이트, 1개, D100" loading="lazy">
+            <div class="item-num-badge">02번</div>
+            <div class="cat-pill-badge">🪥 구강·양치</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">2분 타이머·30초 알림</div>
+            <div class="product-name">오랄비 바이탈리티 초미세모 전동칫솔, 화이트, 1개, D100</div>
+            <div class="product-meta">
+              <span class="price-val">31,150원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+        <a class="product-card catalog-card" 
+           href="https://www.coupang.com/vp/products/295455246?itemId=2230318239&vendorItemId=5310365202&lptag=AF7086198" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           data-category="oralcare"
+           data-title="크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개"
+           data-desc="10개 5,270원, 한 자루 527원">
+          <div class="product-thumb-wrap">
+            <img class="product-thumb" src="assets/oralcare_manualtoothbrush.png" alt="크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개" loading="lazy">
+            <div class="item-num-badge">03번</div>
+            <div class="cat-pill-badge">🪥 구강·양치</div>
+          </div>
+          <div class="product-info">
+            <div class="product-tag">10개 5,270원, 한 자루 527원</div>
+            <div class="product-name">크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개</div>
+            <div class="product-meta">
+              <span class="price-val">5,270원</span>
+              <span class="rocket-badge">로켓배송</span>
+            </div>
+          </div>
+          <div class="btn-buy secondary">
+            최저가 ➔
+          </div>
+        </a>
+      </div>
+    </div>
     </div>
 
     <!-- 검색 결과 없음 배너 -->
@@ -3606,7 +3689,7 @@
 
     // URL Hash support (#kitchen, #living, #food, #desk)
     const hash = window.location.hash.replace("#", "");
-    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid", "bodycare", "lighting", "fridge", "insulation", "mobile", "airfryer", "power", "safety", "noise", "drain", "mold", "foodbin", "kitchenwash", "carsnow", "winterskin", "homeparty", "footwarm", "hotdrink", "lunchbox", "bathstorage", "oralcare", "diytools"].includes(hash)) {
+    if (hash && ["kitchen", "living", "food", "desk", "bath", "car", "cleaning", "winter", "laundry", "sleep", "homecafe", "workout", "pet", "camping", "travel", "storage", "entryway", "humid", "bodycare", "lighting", "fridge", "insulation", "mobile", "airfryer", "power", "safety", "noise", "drain", "mold", "foodbin", "kitchenwash", "carsnow", "winterskin", "homeparty", "footwarm", "hotdrink", "lunchbox", "bathstorage", "oralcare", "diytools", "recycle", "kitchentools"].includes(hash)) {
       const targetBtn = document.querySelector(`.pill-btn[data-filter="${hash}"]`);
       if (targetBtn) {
         targetBtn.click();

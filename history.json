@@ -924,6 +924,39 @@
     "item_num": 3
   },
   {
+    "item_id": "oralcare_waterflosser",
+    "title": "비타할로 휴대용 무선 구강세정기, F5025, 화이트 + 블루",
+    "price": "24,790원",
+    "tag": "로켓배송",
+    "desc": "200ml 물통, 4모드 8단계",
+    "img_name": "oralcare_waterflosser.png",
+    "coupang_url": "https://www.coupang.com/vp/products/4702868681?itemId=5925511130&vendorItemId=73223531885&lptag=AF7086198",
+    "category_key": "oralcare",
+    "item_num": 1
+  },
+  {
+    "item_id": "oralcare_toothbrush",
+    "title": "오랄비 바이탈리티 초미세모 전동칫솔, 화이트, 1개, D100",
+    "price": "31,150원",
+    "tag": "로켓배송",
+    "desc": "2분 타이머·30초 알림",
+    "img_name": "oralcare_toothbrush.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8549496709?itemId=17990327512&vendorItemId=85146911087&lptag=AF7086198",
+    "category_key": "oralcare",
+    "item_num": 2
+  },
+  {
+    "item_id": "oralcare_manualtoothbrush",
+    "title": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개",
+    "price": "5,270원",
+    "tag": "로켓배송",
+    "desc": "10개 5,270원, 한 자루 527원",
+    "img_name": "oralcare_manualtoothbrush.png",
+    "coupang_url": "https://www.coupang.com/vp/products/295455246?itemId=2230318239&vendorItemId=5310365202&lptag=AF7086198",
+    "category_key": "oralcare",
+    "item_num": 3
+  },
+  {
     "item_id": "pet_waterfountain",
     "title": "딩동펫 반려동물 파운틴 올스텐 정수기 2L",
     "price": "27,900원",
