@@ -1056,6 +1056,39 @@
     "item_num": 3
   },
   {
+    "item_id": "recycle_bins",
+    "title": "모노블 더길어진 반전매력 재활용 분리수거함 3p, 혼합색상, 1세트",
+    "price": "9,900원",
+    "tag": "로켓배송",
+    "desc": "페트·유리 / 캔 / 종이 3칸",
+    "img_name": "recycle_bins.png",
+    "coupang_url": "https://www.coupang.com/vp/products/2270477579?itemId=3893378546&vendorItemId=71877993002&lptag=AF7086198",
+    "category_key": "recycle",
+    "item_num": 1
+  },
+  {
+    "item_id": "recycle_twobin",
+    "title": "코멧 원터치 2칸 분리수거함 20L, 화이트",
+    "price": "21,690원",
+    "tag": "로켓배송",
+    "desc": "뚜껑 덮어 냄새·벌레 차단",
+    "img_name": "recycle_twobin.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8969514201?itemId=26250529640&vendorItemId=93229047979&lptag=AF7086198",
+    "category_key": "recycle",
+    "item_num": 2
+  },
+  {
+    "item_id": "recycle_bags",
+    "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 100개, 60L",
+    "price": "6,590원",
+    "tag": "로켓배송",
+    "desc": "100매 6,590원, 한 장 66원",
+    "img_name": "recycle_bags.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8350616562?itemId=24124670004&vendorItemId=91143810353&lptag=AF7086198",
+    "category_key": "recycle",
+    "item_num": 3
+  },
+  {
     "item_id": "safety_doorhook",
     "title": "모락 현관문 안전고리 이중장금 문손잡이 안전잠금장치 블랙, 1개",
     "price": "7,270원",
