@@ -693,6 +693,39 @@
     "item_num": 3
   },
   {
+    "item_id": "kitchentools_board",
+    "title": "도블레 국산 특허받은 칼집나지 않는 항균도마, 말린장미, 2개",
+    "price": "24,800원",
+    "tag": "로켓배송",
+    "desc": "칼집 안 나는 특허 소재",
+    "img_name": "kitchentools_board.png",
+    "coupang_url": "https://www.coupang.com/vp/products/127817014?itemId=29199796178&vendorItemId=96120243149&lptag=AF7086198",
+    "category_key": "kitchentools",
+    "item_num": 1
+  },
+  {
+    "item_id": "kitchentools_sharpener",
+    "title": "아마폴라 칼갈이 가위갈이 가정용 멀티 샤프너 4in1, 블랙, 1개",
+    "price": "6,500원",
+    "tag": "로켓배송",
+    "desc": "정가 9,500원 → 6,500원",
+    "img_name": "kitchentools_sharpener.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8311193918?itemId=23982498718&vendorItemId=91015699366&lptag=AF7086198",
+    "category_key": "kitchentools",
+    "item_num": 2
+  },
+  {
+    "item_id": "kitchentools_slicer",
+    "title": "비로르 채칼 멀티 필러 야채 감자칼, 실버, 1개",
+    "price": "3,900원",
+    "tag": "로켓배송",
+    "desc": "감자 껍질부터 채썰기까지",
+    "img_name": "kitchentools_slicer.png",
+    "coupang_url": "https://www.coupang.com/vp/products/8987710949?itemId=26323093101&vendorItemId=93300445224&lptag=AF7086198",
+    "category_key": "kitchentools",
+    "item_num": 3
+  },
+  {
     "item_id": "kitchenwash_sponge",
     "title": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미, 8개입, 1개",
     "price": "9,200원",
